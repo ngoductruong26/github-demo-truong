@@ -1,0 +1,30 @@
+=========================================
+   H? TH?NG QU?N LÝ TÀI KHO?N (DEMO)     
+=========================================
+
+>> B?T ??U CH?C N?NG 1: QU?N LÝ TÀI KHO?N <<
+
+[1] Admin xem danh sách h? th?ng:
+  - U01 | Nguy?n V?n A
+  - U02 | Tr?n Th? B
+  - U03 | Ph?m V?n C
+
+[2] Admin xem chi ti?t User U01 (Yêu c?u M?t kh?u ph?i b? ?N):
+  K?t qu?: ID: U01, Name: Nguy?n V?n A, Email: a@mail.com, Phone: 0901234567, Role: CUSTOMER, M?t kh?u: [?Ã ?N]
+
+[3] Admin c?p nh?t thông tin User U02:
+  Tên c?: Tr?n Th? B
+  Tên m?i sau khi Admin c?p nh?t: Tr?n Th? B Ph?y (?ã S?a)
+
+
+>> B?T ??U CH?C N?NG 2: XÓA TÀI KHO?N <<
+
+[1] Th? xóa ng??i dùng ch?a có ??n hàng (U02):
+  Tr?ng thái h? th?ng tr? v?: THÀNH CÔNG: Xóa tài kho?n thành công
+
+[2] Th? xóa ng??i dùng ?Ã CÓ l?ch s? ??t ??n hàng (U01):
+  Tr?ng thái h? th?ng tr? v?: TH?T B?I: Ch? xóa ???c n?u ng??i dùng ?ó ch?a t?ng ??t ??n hàng nào.
+
+=========================================
+ K?T THÚC DEMO - M?I CH?C N?NG ??U HO?T ??NG
+=========================================

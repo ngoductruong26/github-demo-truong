@@ -1,0 +1,4 @@
+bdd\ATMLoginSteps.class
+demo\giadinh\RunCucumberTest.class
+demo\giadinh\steps\AdminManageUsersSteps.class
+domain\ATMLogintest.class

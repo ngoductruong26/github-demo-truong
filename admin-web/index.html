@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stationery - Admin Management</title>
+    <meta name="description" content="Quản trị khách hàng hệ thống văn phòng phẩm">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar glass-panel">
+            <div class="logo">
+                <ion-icon name="color-palette"></ion-icon>
+                <h2>StationeryPro</h2>
+            </div>
+            <nav class="nav-menu">
+                <a href="#" class="nav-item active">
+                    <ion-icon name="people-outline"></ion-icon>
+                    <span>Quản lý Tài Khoản</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <ion-icon name="cart-outline"></ion-icon>
+                    <span>Quản lý Đơn hàng</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <ion-icon name="cube-outline"></ion-icon>
+                    <span>Kho Hàng</span>
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="header glass-panel">
+                <div class="search-bar">
+                    <ion-icon name="search-outline"></ion-icon>
+                    <input type="text" id="searchInput" placeholder="Tìm kiếm người dùng...">
+                </div>
+                <div class="admin-profile">
+                    <img src="https://ui-avatars.com/api/?name=Admin+Root&background=0D8ABC&color=fff" alt="Admin" class="avatar">
+                    <div class="admin-info">
+                        <strong>Super Admin</strong>
+                        <span>System Owner</span>
+                    </div>
+                </div>
+            </header>
+
+            <section class="content-table-wrapper glass-panel">
+                <div class="table-header">
+                    <h3>Danh sách khách hàng</h3>
+                </div>
+                <div class="table-responsive">
+                    <table class="premium-table">
+                        <thead>
+                            <tr>
+                                <th>Khách hàng</th>
+                                <th>Số điện thoại</th>
+                                <th>Trạng thái</th>
+                                <th>Lịch sử đơn hàng</th>
+                                <th>Hành động</th>
+                            </tr>
+                        </thead>
+                        <tbody id="userTableBody">
+                            <!-- JS Render Here -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Modals -->
+    <div class="modal-overlay" id="detailModal">
+        <div class="modal-content glass-panel bounce-in">
+            <div class="modal-header">
+                <h3>Chi tiết tài khoản</h3>
+                <button class="close-btn" id="closeModalBtn"><ion-icon name="close-outline"></ion-icon></button>
+            </div>
+            <div class="modal-body">
+                <div class="profile-header">
+                    <img id="detailAvatar" src="" alt="Avatar">
+                    <div class="profile-title">
+                        <h4 id="detailName">...</h4>
+                        <span id="detailId" class="badge">...</span>
+                    </div>
+                </div>
+                
+                <div class="form-group grid">
+                    <div class="input-wrap">
+                        <label>Số điện thoại</label>
+                        <input type="text" id="detailPhone" readonly>
+                    </div>
+                    <div class="input-wrap">
+                        <label>Tổng đơn hàng</label>
+                        <input type="text" id="detailOrders" readonly>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Địa chỉ Email</label>
+                    <input type="text" id="detailEmail" readonly>
+                </div>
+                <!-- BẢO MẬT: Mật khẩu -->
+                <div class="form-group security-block">
+                    <label><ion-icon name="lock-closed"></ion-icon> Mật khẩu bảo mật</label>
+                    <input type="text" value="****************" readonly class="masked-input">
+                    <small>Admin tuyệt đối không được xem hoặc thay đổi mật khẩu của người dùng.</small>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-danger" id="deleteBtn"><ion-icon name="trash-outline"></ion-icon> Yêu cầu Xóa tài khoản</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">
+        <ion-icon name="information-circle" id="toastIcon"></ion-icon>
+        <span id="toastMsg">Message</span>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
